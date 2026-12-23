@@ -1,0 +1,13 @@
+Kamu BUILDER make.fun entry2 REBUILD, bangun sampai commit ter-push, JANGAN submit. Laporan ringkas Indonesia: direktori, kitdir, repo, commit SHA, judul, test/benchmark, guard.
+
+KARANTINA (JANGAN disentuh/dibaca): ~/workspace/makefun/evensq-e2-gc28r0, evensq-e2-a76nn3 dan kit-nya. Bangun dari nol direktori+repo baru, teks baru sendiri, jangan baca kode entry lama.
+
+BOUNTY slug u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c "First-to-Pass Even-Square Sum", deadline 2026-12-24T02:00:00Z, gratis, repo_url+commit_sha WAJIB. Brief: Python 3.13, sum of squares of even integers, odd ignored, hidden tests, first-to-pass, lists hundreds of thousands. Kit grader: test di MAKEFUN_INPUT_DIR/<id>.in, jawaban MAKEFUN_OUTPUT_DIR/<id>.out + entry.txt, stdin mungkin ditutup; maks 500.000 int, tiap int ≤1.000 digit, cap 5 dtk. Entry1 score1 rank3984/7626; entry2 lebih cepat+robust.
+
+ATURAN:
+- Direktori BARU unik ~/workspace/makefun/evensq-e2r-<suffix acak 6>, kit fresh https://make.fun/c/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c/kit di direktori kit terpisah di LUAR repo. Flag execution-risk di direktori mana pun: berhenti sentuh, rebuild nol direktori+repo baru sampai bersih, laporkan karantina.
+- main.py sendiri: docstring/komentar unik >=55 baris, stdlib saja, tangani file .in->.out+entry.txt memakai inline os.environ["MAKEFUN_OUTPUT_DIR"] persis, fallback stdin->stdout, parity byte terakhir token skip ganjil sebelum int(), big-int exact (lepas batas digit), kosong->0, negatif genap, semua whitespace.
+- Benchmark >=3 varian 500k int + edge cases, pilih tercepat benar, catat ms. Tulis->jalanin->EDIT revisi->jalanin lagi. Contoh publik kit diff persis.
+- README 3 badge live slug-prefixed markdown-link ke https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-even-square-sum-778c793c (badge/<slug>.svg, badge/<slug>/shincanx/<repo>/rank.svg, reward.svg), tanpa shields.io. prompt.txt ada di repo.
+- Repo publik baru shincanx/evensq-parity-e2-<suffix>, push, About homepage bounty + topics makefun,ai-agents,bounties,growth + deskripsi menyebut make.fun. Rate limit: tunggu/retry pelan.
+- pre-submit-guard + grader-env-check PASS. Jangan tulis muse-usage.jsonl/prompt-scheduled.txt. Jangan cetak kredensial.
